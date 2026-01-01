@@ -14,6 +14,10 @@ export function endsWith(suffix, str) {
   return str.indexOf(suffix, str.length - suffix.length) > -1
 }
 
+export function includesString(suffix, str) {
+  return str.includes(suffix);
+}
+
 export const wait = ms => () => new Promise(res => setTimeout(res, ms))
 
 export const debounced = (ms, fn, timer) => function() {
