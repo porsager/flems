@@ -5,7 +5,7 @@ import b from 'bss'
 
 const scripts = document.getElementsByTagName('script')
     , flems = scripts[scripts.length - 1]
-    , runtimeUrlGuess = endsWith('flems.html', flems ? flems.src : '') && flems.src
+    , runtimeUrlGuess = includesString('flems.html', flems ? flems.src : '') && flems.src;
 
 export default function(dom, state, runtimeUrl) {
   state = sanitize(state)
